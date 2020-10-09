@@ -32,6 +32,8 @@ Terminal needs to be very similar to an actual terminal with a limited bash shel
 * cpp-httplib
 * wrench
 
+### Design
+
 Map of files holding file structure and data.
 
 A while loop running server to wait for network connections (mostly handled by cpp-httplib)
