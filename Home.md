@@ -42,7 +42,7 @@ The server is a standard REST server in C++ and needs to interact with Wrench (m
 - Will send back the exact same time back to the client to guarantee the sync-up between client and server.
 - Format of message will be in json with the body containing time, action, and body (if needed) keys
 
-Handling events with relation to Wrench:
+*Handling events with relation to Wrench:
 - The client will ping the server every second to sync between the client and server.
 - Any other interactions with the server will also trigger the sync.
 - These particular server syncs will also be used to update the wrench internal clock.
