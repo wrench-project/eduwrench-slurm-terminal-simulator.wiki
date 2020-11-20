@@ -37,6 +37,8 @@ Terminal needs to be very similar to an actual terminal with a limited bash shel
 
 Front-end contains a map of files holding file structure and data. Any needed data to be transferred to and from the server will be contained here. (Though a copy of the map can be placed on the server as well and be updated on sync-ups)
 Due to Wrench and the web server will block the main thread, one of the two will need to run on a separate thread.
+As a separate issue, because SimGrid handles threads in its own special way, checking for next event cannot be triggered on a separate thread
+requiring a flag to check for events in the main loop thread.
 
 The server is a standard REST server in C++ and needs to interact with Wrench (mostly handled by cpp-httplib)
 * Receives current time of client and will update and match the server's own clock.
